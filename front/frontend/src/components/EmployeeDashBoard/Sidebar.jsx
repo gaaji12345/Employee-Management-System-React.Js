@@ -34,6 +34,11 @@ const Sidebar = () => {
          <span>Salary</span>
       </NavLink>
 
+       <NavLink to={`/employee-dashboard/attendance/${user._id}`} className={({isActive})=>` ${isActive ? "bg-teal-500 " : " "} flex items-center space-x-4 block py-2.5 px-4 rounded` }>
+         <FaCalendarAlt/>
+         <span>Attendence</span>
+      </NavLink>
+
        <NavLink to="/employee-dashboard/setting" className={({isActive})=>` ${isActive ? "bg-teal-500 " : " "} flex items-center space-x-4 block py-2.5 px-4 rounded` }>
          <FaCogs/>
          <span>Setiing</span>

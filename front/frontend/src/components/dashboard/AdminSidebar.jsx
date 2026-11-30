@@ -1,6 +1,7 @@
 import React from 'react'
 import {FaBuilding, FaCalendarAlt, FaCogs, FaMoneyBillWave, FaTachometerAlt, FaUser} from 'react-icons/fa'
 import { NavLink } from 'react-router-dom'
+import {AiOutlineFileText} from 'react-icons/ai'
 
 const AdminSidebar = () => {
   return (
@@ -34,6 +35,17 @@ const AdminSidebar = () => {
          <FaMoneyBillWave/>
          <span>salary</span>
       </NavLink>
+
+       <NavLink to={`/admin-dashboard/attendance`} className={({isActive})=>` ${isActive ? "bg-teal-500 " : " "} flex items-center space-x-4 block py-2.5 px-4 rounded` }>
+               <FaCalendarAlt/>
+               <span>Attendence</span>
+            </NavLink>
+
+            <NavLink to={`/admin-dashboard/attendance-report`} className={({isActive})=>` ${isActive ? "bg-teal-500 " : " "} flex items-center space-x-4 block py-2.5 px-4 rounded` }>
+               <AiOutlineFileText/>
+               <span>Attendence Report</span>
+            </NavLink>
+
 
        <NavLink to="/admin-dashboard/setting"  className={({isActive})=>` ${isActive ? "bg-teal-500 " : " "} flex items-center space-x-4 block py-2.5 px-4 rounded` }>
          <FaCogs/>

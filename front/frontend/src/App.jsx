@@ -20,6 +20,8 @@ import AddL from "./components/levae/AddL";
 import Setting from "./components/EmployeeDashBoard/Setting";
 import Table from "./components/levae/Table";
 import Details from "./components/levae/Details";
+import Attendance from "./components/attendance/Attendance";
+import AttendenceReport from "./components/attendance/AttendenceReport";
 
 function App() {
   return (
@@ -66,6 +68,10 @@ function App() {
          <Route path="employees/leaves/:id" element={<ListL />} />
 
        <Route path="setting" element={<Setting />} />
+      <Route path="attendance" element={<Attendance  />} />
+       <Route path="attendance-report" element={<AttendenceReport  />} />
+
+
 
 
 
