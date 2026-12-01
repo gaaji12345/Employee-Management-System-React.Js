@@ -51,10 +51,7 @@ const AdminSummary = () => {
       <div className='mt-12'>
         <h4 className='text-center text-2xl font-bold'>Leave details</h4>
         <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 '>
-           {/* <SummaryCard icon={<FaFileAlt/>} text="Leave Applied" number={summary.leaveSummary.appliedFor} color="bg-teal-600"></SummaryCard>
-             <SummaryCard icon={<FaCheckCircle/>} text="leave approved" number={summary.leaveSummary.approved} color="bg-teal-600"></SummaryCard>
-         <SummaryCard icon={<FaHourglassHalf/>} text="Leave Pending " number={summary.leaveSummary.pending} color="bg-teal-600"></SummaryCard>
-         <SummaryCard icon={<FaTimesCircle/>} text="Leave Reject" number={summary.leaveSummary.rejected} color="bg-teal-600"></SummaryCard> */}
+         
 
          <SummaryCard
   icon={<FaFileAlt />}
@@ -82,6 +79,8 @@ const AdminSummary = () => {
   text="Leave Rejected"
   number={summary.leaveSummary.rejected}
   color="bg-teal-600"
+  
+
 />
 
 
